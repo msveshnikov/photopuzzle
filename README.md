@@ -1,26 +1,93 @@
-# Photo Puzzle 15
+<div align="center">
 
-The classic sliding "15" puzzle with photographs — a 2026 remake of the old Cordova "Photo Puzzle 15" app
-(`com.maxsoft.photopuzzle`, the original page is kept in `legacy/`).
+# 🧩📸 Photo Puzzle 15
 
-- **Acrylic 3D tiles** with the photo printed on top, on a smoked-glass tray that shows a ghost of the picture,
-  over a blurred, slowly drifting copy of the photo with bokeh. Tiles lift, lean and squash; a tile that reaches its
-  home glows gold and rings a kalimba note; the solved picture fuses into one sheet with a shine sweep, fireworks
-  and confetti.
-- **46 photographs** (Unsplash) in four albums: Nature, Travel, Animals, Flowers. Four sizes: 3×3, 4×4, 5×5, 6×6.
-- Stars for few moves, best moves/time per picture and size, a daily picture, peek at the whole picture (hold the
-  eye), optional numbers, ghost image, statistics, auto-saved game, RU / EN, portrait and landscape,
-  touch (tap or swipe a whole row) / mouse / keyboard / gamepad.
+### The classic "15" sliding puzzle with 46 beautiful photos and glossy 3D tiles.
 
-Live: https://maxims.top/photopuzzle/ (Web build + `PhotoPuzzle15.apk` + `PhotoPuzzle15.exe`). Google Play:
-https://play.google.com/store/apps/details?id=com.maxsoft.photopuzzle
+**Slide the tiles and bring the picture back together. Play it in your browser, on Android or on Windows.**
 
-## Tools
+[![Play Now](https://img.shields.io/badge/PLAY_NOW-Free_in_Browser-e8b04a?style=for-the-badge)](https://maxims.top/photopuzzle/)
+[![Google Play](https://img.shields.io/badge/Google_Play-Get_it-34a853?style=for-the-badge&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.maxsoft.photopuzzle)
+[![Android APK](https://img.shields.io/badge/Android-APK-3ddc84?style=for-the-badge&logo=android&logoColor=white)](https://maxims.top/photopuzzle/PhotoPuzzle15.apk)
+[![Windows](https://img.shields.io/badge/Windows-EXE-0078d4?style=for-the-badge&logo=windows&logoColor=white)](https://maxims.top/photopuzzle/PhotoPuzzle15.exe)
 
-- Godot 4.8: `C:\Users\msves\OneDrive\Рабочий стол\Godot_v4.8-stable_win64.exe`
-- Python 3.12 with numpy, scipy, pillow, requests; ffmpeg (for `tools/make_audio.py`)
+[![Godot](https://img.shields.io/badge/Godot-4.8-478cbf?style=for-the-badge&logo=godotengine&logoColor=white)](https://godotengine.org/)
+![Genre](https://img.shields.io/badge/Genre-Sliding_Puzzle-9b5de5?style=for-the-badge)
+![Photos](https://img.shields.io/badge/Photos-46_from_Unsplash-111111?style=for-the-badge&logo=unsplash&logoColor=white)
+![Languages](https://img.shields.io/badge/Languages-EN_%7C_RU-d8402b?style=for-the-badge)
+![No ads](https://img.shields.io/badge/No_ads-Works_offline-20a88b?style=for-the-badge)
 
-## Run and test
+**[🎮 Play Online](https://maxims.top/photopuzzle/) · [✨ Features](#features) · [🖼️ Screenshots](#screenshots) · [🕹️ Controls](#controls) · [🛠️ Run Locally](#run-locally) · [📦 Build](#build--deploy)**
+
+![Photo Puzzle 15](store/play/feature_en.png)
+
+</div>
+
+> A rainbow lorikeet, the northern lights, Cinque Terre at dusk — cut into tiles, shuffled, one tile missing.
+> Slide them back, watch every tile glow gold as it finds its home, and see the photo fuse together in fireworks.
+
+<a name="features"></a>
+## ✨ Features
+
+- 🧊 **Glossy 3D tiles**: acrylic tiles with the photo printed on top, on a smoked-glass tray that shows a ghost of
+  the picture, over a blurred, slowly drifting copy of the photo with bokeh
+- 🎞️ **Juicy animation**: tiles lift, lean and squash; a tile that reaches its place glows gold and rings a note;
+  the solved picture fuses into one sheet with a shine sweep, fireworks and confetti
+- 🖼️ **46 hand-picked photos** in four albums: Nature, Travel, Animals and Flowers
+- 📐 **Four sizes**: 3×3 Easy, 4×4 Classic, 5×5 Hard, 6×6 Expert
+- ⭐ **Stars** for solving in few moves, best moves and time for every picture and size, statistics
+- 📅 **Daily picture**: the same puzzle for everyone today
+- 👁️ **Peek** at the whole picture (hold the eye), optional **numbers** and a ghost image as hints
+- 👆 **Tap a tile or swipe a whole row**; mouse, keyboard and gamepad work too
+- 💾 Auto-saved game, portrait and landscape, English and Russian
+- 🎵 Relaxing music made with Suno, synthesized tile clacks and chimes
+- 🔒 No ads, no accounts, no internet needed, no data collected
+
+> **[▶ Play Photo Puzzle 15 now](https://maxims.top/photopuzzle/)** — or get it on
+> **[Google Play](https://play.google.com/store/apps/details?id=com.maxsoft.photopuzzle)**.
+
+<a name="screenshots"></a>
+## 🖼️ Screenshots
+
+<div align="center">
+
+<img src="store/play/en/screen_1_menu.jpg" width="30%" alt="Menu"> <img src="store/play/en/screen_2_play.jpg" width="30%" alt="Playing"> <img src="store/play/en/screen_3_gallery.jpg" width="30%" alt="Gallery">
+<img src="store/play/en/screen_4_solved.jpg" width="30%" alt="Solved"> <img src="store/play/en/screen_5_numbers.jpg" width="30%" alt="Numbers hint"> <img src="store/play/en/screen_6_peek.jpg" width="30%" alt="Peek">
+
+</div>
+
+<a name="controls"></a>
+## 🕹️ Controls
+
+| Action | Touch | Mouse / keyboard | Gamepad |
+|---|---|---|---|
+| Slide tiles | tap a tile in line with the gap, or swipe a whole row | click or drag · arrows / WASD | D-pad |
+| Peek at the whole picture | hold the 👁 button | hold the 👁 button · hold Space | — |
+| Number hints on/off | settings | N | — |
+| Continue the saved game | Continue button | Enter | — |
+| Back / menu | ← button | Esc / Backspace | — |
+
+## 🗂️ What's inside
+
+Everything is code: meshes, UI, icons and sounds are generated by scripts; the only scene is `scenes/main.tscn`.
+
+| Path | What |
+|---|---|
+| `scripts/main.gd` | flow, menu demo, input, solving, saving |
+| `scripts/puzzle.gd` | the rules (pure, unit-tested by `--autotest`) |
+| `scripts/board_view.gd`, `fx.gd` | tray, tiles and every tile animation; sparks, rings, fireworks |
+| `scripts/world.gd`, `photos.gd` | camera fitting, lights, glow, photo background; the picture list and loading |
+| `scripts/hud.gd`, `ui.gd`, `icon.gd` | all UI, theme, vector icons |
+| `scripts/game.gd`, `sfx.gd` | settings, progress, EN/RU strings; audio and music |
+| `shaders/` | tile, tray, photo sheet, background, logo, rounded thumbnails, ring |
+| `tools/` | photo download, sound synthesis, icon, Google Play art |
+| `assets/` | photos (`.jpg`, decoded at runtime), music, sounds, font — see [`assets/CREDITS.md`](assets/CREDITS.md) |
+| `legacy/` | the original Cordova version of the app |
+
+<a name="run-locally"></a>
+## 🛠️ Run Locally
+
+You need **Godot 4.8** (and Python 3.12 with numpy, scipy, pillow, requests and ffmpeg for the tools).
 
 ```
 godot --path .                                              # play
@@ -32,7 +99,7 @@ python tools/make_icon.py                                   # app icon (Android 
 
 Flags: `--lang=en|ru`, `--mute`.
 
-## Build & deploy
+## 📦 Build & Deploy
 
 ```
 godot --headless --path . --export-release "Windows Desktop" build/windows/PhotoPuzzle15.exe
@@ -50,23 +117,20 @@ godot --path . -- --card --w=2048 --h=1000                  # feature graphic so
 python tools/play_store.py                                  # screenshots + feature graphic -> store/play/, store/card.jpg
 ```
 
-Needs `android/build` (Godot 4.8 Android build template, with `android/build/.gdignore` and `android/.build_version`)
-and the upload key `~/.android/d2048-upload.jks` wired in `.godot/export_credentials.cfg` (git-ignored).
-Bump `version/code` and `version/name` in both Android presets (and `config/version`) for every Play release.
+Needs `android/build` (the Godot 4.8 Android build template, with `android/build/.gdignore` and
+`android/.build_version`) and the upload key wired in `.godot/export_credentials.cfg` (git-ignored). Bump
+`version/code` and `version/name` in both Android presets (and `config/version`) for every Play release. Store texts
+are in [`store/listing.md`](store/listing.md), the privacy policy in [`store/privacy.html`](store/privacy.html).
+Notes for publishing in Play Console are in [`AGENTS.md`](AGENTS.md).
 
-Play Console: app id 4976176242007859600 (developer 5957945224586801272), default listing en-US plus ru-RU
-("Фото Пазл 15"). 2.0.0 (code 20000) went to production review on 2026-12-17 together with new texts, icon,
-feature graphic and screenshots. Uploading in the built-in browser (its file upload takes ≤10 MB): serve the folder
-with a local CORS server on 127.0.0.1:8765, then in the page `fetch()` the file into a `File` and either set it on
-the release page's `input[type=file]` (+ `change` event) or fire `dragenter/dragover/drop` with a `DataTransfer` on
-a listing slot (an empty slot's "Добавьте ассеты…" element, or two parents above its "Объектов: N из M" label).
-Drop screenshots one at a time to keep their order.
+## 🙏 Credits
 
-## Layout
+- Photos: [Unsplash](https://unsplash.com/) photographers (Unsplash License), listed in [`assets/CREDITS.md`](assets/CREDITS.md)
+- Music: made with [Suno](https://suno.com/) for this game · Sounds: [Kenney](https://kenney.nl/) (CC0) and synthesized
+- Font: Rubik (SIL OFL) · Engine: [Godot](https://godotengine.org/)
 
-- `scripts/main.gd` flow, menu demo, input, solving, saving; `puzzle.gd` the rules (pure, unit-tested)
-- `scripts/board_view.gd` tray + tiles + all tile animations; `fx.gd` sparks, rings, fireworks
-- `scripts/world.gd` camera fitting, lights, glow, photo background; `photos.gd` the picture list and loading
-- `scripts/hud.gd` all UI; `ui.gd` theme; `icon.gd` vector icons; `game.gd` settings, progress, strings; `sfx.gd` audio
-- `shaders/` tile, tray, photo sheet, background, logo, rounded thumbnails, ring
-- `tools/` photo download, sound synthesis, icon, Play art
+<div align="center">
+
+Made by **MaxSoft** · more games at **[maxims.top](https://maxims.top/)**
+
+</div>
