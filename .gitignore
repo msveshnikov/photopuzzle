@@ -1,0 +1,10 @@
+.godot/
+build/
+renders/game/
+renders/tmp*
+renders/*.log
+renders/trailer/
+renders/photos_src/
+android/
+*.tmp
+__pycache__/
