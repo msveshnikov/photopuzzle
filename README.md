@@ -54,6 +54,14 @@ Needs `android/build` (Godot 4.8 Android build template, with `android/build/.gd
 and the upload key `~/.android/d2048-upload.jks` wired in `.godot/export_credentials.cfg` (git-ignored).
 Bump `version/code` and `version/name` in both Android presets (and `config/version`) for every Play release.
 
+Play Console: app id 4976176242007859600 (developer 5957945224586801272), default listing en-US plus ru-RU
+("Фото Пазл 15"). 2.0.0 (code 20000) went to production review on 2026-12-17 together with new texts, icon,
+feature graphic and screenshots. Uploading in the built-in browser (its file upload takes ≤10 MB): serve the folder
+with a local CORS server on 127.0.0.1:8765, then in the page `fetch()` the file into a `File` and either set it on
+the release page's `input[type=file]` (+ `change` event) or fire `dragenter/dragover/drop` with a `DataTransfer` on
+a listing slot (an empty slot's "Добавьте ассеты…" element, or two parents above its "Объектов: N из M" label).
+Drop screenshots one at a time to keep their order.
+
 ## Layout
 
 - `scripts/main.gd` flow, menu demo, input, solving, saving; `puzzle.gd` the rules (pure, unit-tested)
