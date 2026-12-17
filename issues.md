@@ -4,4 +4,4 @@
   no autowrap on the info line, `size.y = 0` before `reset_size()` and one more layout on the next frame.
 - `--check-only -s` reports `Game` / `Sfx` as unknown identifiers: autoloads are not loaded in that mode, ignore.
 - Godot imports `.png` files inside `build/` → `.gdignore` in build/, renders/, store/, legacy/, tools/.
-- Suno download needs download credits (the free plan has none) → music links in `assets/music/README.md`.
+- Suno download needs download credits (the free plan has none) → the user downloaded the MP3s by hand (fixed).

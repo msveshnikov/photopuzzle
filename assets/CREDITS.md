@@ -67,7 +67,6 @@ icon uses the "lorikeet" photo. Downloaded by `tools/make_photos.py`; the source
 ## Music
 
 - Menu "Postcards" and game "Sliding Pieces" — made with Suno for this game (see `music/README.md`).
-- Until those files are added: synthesized ambient tracks from 2048 Galaxy (`tools/make_audio.py` there).
 
 ## Font — SIL Open Font License 1.1
 

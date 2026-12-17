@@ -10,5 +10,4 @@ menu and every `game_*` file in a game, crossfading between them (`.ogg` or `.mp
 | `game_1` | Sliding Pieces (lo-fi jazz), take 1 | https://suno.com/song/40c2c550-735b-44fb-89fd-7c5600e0965d |
 | `game_2` | Sliding Pieces, take 2 | https://suno.com/song/09bc6c82-1714-446e-8428-93d546726d42 |
 
-The Suno account had no download credits, so the files have to be downloaded by hand. Until then `menu_1.ogg` and
-`game_1.ogg` are the synthesized ambient tracks of 2048 Galaxy: delete them when the Suno files are in.
+The MP3s downloaded from Suno were converted to Ogg Vorbis (`ffmpeg -c:a libvorbis -q:a 4`, ~2.3 MB each).

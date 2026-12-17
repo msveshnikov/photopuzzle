@@ -20,8 +20,8 @@ Choices made without asking, with the reason.
   kalimba note (rising pentatonic scale with the number of tiles home) when a tile reaches its place, solve
   sequence (last tile flies in, glow wave, photo sheet fades in with a shine sweep, fireworks, confetti, stars).
 - **Daily picture:** the same photo and the same shuffle for everyone that day (seed from the date), 4×4.
-- **Music:** two Suno tracks (menu "Postcards", game "Sliding Pieces"); the account had no download credits, so
-  the user downloads them; until then the synthesized ambient tracks from 2048 Galaxy are used.
+- **Music:** two Suno tracks (menu "Postcards", game "Sliding Pieces"); two takes of each, downloaded by
+  the user (no download credits) and converted to Ogg Vorbis q4.
 - **Renderer:** Mobile on desktop, Compatibility on Web and Android (same as the other games). Linear tonemap
   (the photos must not be tone-mapped), glow only above 1.05 for the gold highlights.
 - **Android:** no INTERNET permission, only VIBRATE. Site APK = release, arm64, signed with the Play upload key;
